@@ -3,6 +3,7 @@ id: invite-official-to-church
 name: Invite an official to church
 visibility: private
 risk: low
+ladder_level: 2
 people_needed: "The pastor and a few members who have lived the problem"
 time_needed: "Weeks, not a single Sunday"
 good_outcome: "The official attends and gives a dated reply on one named problem"

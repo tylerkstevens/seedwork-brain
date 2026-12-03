@@ -3,6 +3,7 @@ id: petition
 name: Petition
 visibility: public
 risk: med
+ladder_level: 3
 people_needed: "People willing to put a name on a public request"
 time_needed: "Days to weeks"
 good_outcome: "A written request is delivered to a named office, and a reply or a refusal is recorded"

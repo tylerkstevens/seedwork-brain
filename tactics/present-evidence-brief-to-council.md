@@ -3,6 +3,7 @@ id: present-evidence-brief-to-council
 name: Present an evidence brief to a council or committee
 visibility: public
 risk: med
+ladder_level: 3
 people_needed: "A small group that can speak to the brief"
 time_needed: "Days to assemble sourced facts; longer if testimony is still coming in"
 good_outcome: "The brief is received by a named body, and a reply or a refusal is recorded"

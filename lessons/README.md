@@ -57,7 +57,7 @@ The example above is a format sample. It is not a real congregation and must not
 - A real church name, a member's name, or a phone number.
 - Words the app is not allowed to conclude on its own: corrupt, sabotage, evil, enemy.
 - A new national percentage ("so availability is now 50%"). National figures stay in `issues/`, with their dates and URLs.
-- A next-step order ("therefore petition, then stay away"). The pastor chooses the next option from the tactic files, another day.
+- A roadmap inside the note ("therefore petition, then stay away"). The check-in prompt may offer one next step and two alternatives beside the lesson. That offer is not copied into the note.
 
 ## Invalid entry
 

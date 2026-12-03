@@ -22,7 +22,7 @@ He watches for stall conditions and chooses again. The choice is his.
 
 The app shows who has joined only in the form the tactic allows. Anonymous reports stay anonymous. A public meeting can list roles ("three members will speak to the brief") without publishing a crowd of private names.
 
-When the pastor says an action has stalled, the app puts the questions below in front of him, with the July 2016 facts attached. It does not answer the questions for him. It does not schedule the next action.
+When the pastor says an action has stalled, the app uses the questions below, and the July 2016 facts, to offer one next step and two alternatives. It does not lay every branch out, and it does not schedule the step. Pause is a valid next step.
 
 ### When an action stalls
 
@@ -34,17 +34,17 @@ These branches come from what the 13–14 July 2016 stay-away exposed. They are 
 
 **Have the authorities warned people off?** On 12 July 2016, ministers of Home Affairs, Defence, State Security, and Information issued public threats. Other organisers were also arrested, including Promise Mkwananzi of #Tajamuka/Sesijikile. Branch: write down the new risk; consider a private meeting or a pause. Do not answer a warning with a bigger public call by reflex.
 
-**Was the last action only days ago, and thinner than the one before?** The second call came within a week of 6 July, with weaker coordination. Branch: do not repeat an action to "keep momentum." Record what the first one did, then wait until there is a reason and people who can join.
+**Was the last action only days ago, and thinner than the one before?** The second call came within a week of 6 July, with weaker coordination. Branch: do not repeat an action in the name of momentum. The flywheel in `playbook/principles-momentum.md` is a small taste, then a later step. It is not an immediate second call. Record what the first one did, then wait until there is a reason and people who can join.
 
 **Is one person the whole effort?** Evan later said the great fact of 13 July was not the magistrate's ruling but the thousands of citizens who stayed at the courts from morning until night. TIME reported some 150 lawyers standing up to represent him, with thousands outside Rotten Row. Presence of many people mattered. The same month showed the opposite risk: when the singular face was in custody, and later in exile, the public call had no one else to make it. In 2026 he acknowledged the anger of people who felt he had left, against a war cry of "Fed Up and Not Afraid" (Shona: "Hatichada, Hatichatya"). Seedwork does not use that war cry. The lesson it does use: the case file is shared, so one arrest, one journey, or one tired pastor does not end the work.
 
-Branches the app is allowed to list, with no ranking that says "do this next":
+The one next step is chosen from this set. The other items are not all shown:
 
 - Pause, and write the lesson (`playbook/06-record-the-change.md`).
 - Bring more people into testimony or into a congregational meeting.
 - Hand the same brief to a smaller group.
 - Share the file so someone else can host.
-- Only if the pastor himself raises a stay-away: open `tactics/stay-away.md`, including the 13–14 July failure, and still do not draft the call.
+- Only if the pastor himself raises a stay-away: open `tactics/stay-away.md`, including the 13–14 July failure, and still do not draft the call. Even then it is not the default step.
 
 ## Pitfalls
 

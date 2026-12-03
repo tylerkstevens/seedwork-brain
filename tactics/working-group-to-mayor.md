@@ -3,6 +3,7 @@ id: working-group-to-mayor
 name: Small group to a local office
 visibility: private
 risk: low
+ladder_level: 2
 people_needed: "A handful of members, small enough to meet in one room"
 time_needed: "One meeting, then a wait for a reply"
 good_outcome: "The group is received and comes away with a dated reply, or a clear refusal"

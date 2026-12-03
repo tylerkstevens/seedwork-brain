@@ -3,6 +3,7 @@ id: community-meeting
 name: Community meeting
 visibility: public
 risk: low
+ladder_level: 1
 people_needed: "The congregation, or whoever will come"
 time_needed: "One gathering"
 good_outcome: "The people in the room agree a shared problem in their own words, and that wording is written down"

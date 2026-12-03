@@ -3,6 +3,7 @@ id: public-debate-or-qa
 name: Public questions with an official
 visibility: public
 risk: med
+ladder_level: 3
 people_needed: "A congregation, and one official willing to attend"
 time_needed: "Weeks to agree the question and the date"
 good_outcome: "The official answers questions on one named policy, in public, and the answers are written down"

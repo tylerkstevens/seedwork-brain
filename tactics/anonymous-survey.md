@@ -3,6 +3,7 @@ id: anonymous-survey
 name: Anonymous survey
 visibility: private
 risk: low
+ladder_level: 1
 people_needed: "As many members as will answer; one church is enough"
 time_needed: "Days. The closest historical window was public, not a survey: five days, then 25, ending 25 May 2016"
 good_outcome: "Dated reports, grouped by problem and place, with no names attached, shown back to the congregation"

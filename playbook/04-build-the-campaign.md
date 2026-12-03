@@ -8,7 +8,7 @@ title: Build the Campaign
 
 ## Purpose
 
-"Campaign" here means a respectful way to raise one shared problem with the people who can answer it. The pastor chooses a single option from the closed list in `tactics/`. The app shows trade-offs. It does not hand him a sequence.
+"Campaign" here means a respectful way to raise one shared problem with the people who can answer it. The pastor chooses. The app offers one next step for now, plus two alternatives, from the closed list in `tactics/`. It does not hand him the rest of the ladder.
 
 Bringing more people in is the only kind of growth this stage encourages. A louder confrontation is not the next card on the table.
 
@@ -18,13 +18,13 @@ He looks at what the congregation already has: a named hurt, some testimony or n
 
 He decides who speaks, whether names are used, and what the ask is. One issue, one office or one room, one question that can be answered ("What can your office do about this, and by when?").
 
-He does not have to pick the option with rank 1. Rank is a sort the model uses so the trade-offs are readable.
+He does not have to take the offered step. The two alternatives are there so a no is cheap. Refusing all three is allowed. What he must not be handed is every remaining rung, which is the freeze the momentum file is written to prevent.
 
 ## What the app does
 
-`prompts/campaign-options.md` reads the tactic files and returns each relevant option with its risk, visibility, people needed, time, good outcome, and what can go wrong.
+`prompts/campaign-options.md` reads the tactic files and `playbook/principles-momentum.md`. It returns one next step and two alternatives, each with its risk, ladder level, and what can go wrong. It does not return the other tactics.
 
-Default sort, which the pastor may ignore: if testimony is still thin, options that gather or meet inside the congregation sort above options that go public. Stay-away stays last and is marked last resort. If the pastor has said it is off the table, it is omitted and the omission is stated.
+The step is the smallest honest one. Thin testimony stays at ladder level 1. A public tactic is not offered as the step while the congregation has only a mood. `stay-away` is level 4 and is not offered unless the pastor has raised it himself.
 
 The app does not invent a ninth tactic. No march, no road blockade, no hashtag launch, no court gathering. Those things appear in the 2016 history. They are not on this menu.
 
@@ -34,7 +34,7 @@ A one-page evidence brief (law, office, budget, testimony, URLs) is a product fo
 
 ## Pitfalls
 
-- A plan that reads "survey, then meeting, then petition, then stay-away." That is the forbidden sequence. Each option is a choice, informed by what stalled last time, not a rung the pastor owes.
+- A roadmap that reads "survey, then meeting, then petition, then stay-away." One step plus two alternatives is the whole offer. The later rungs are not a debt he owes.
 - Choosing a public option before there is anything to say except anger. The June 2016 meeting worked as a template because the question was specific: planned bond notes, asked of the Reserve Bank governor.
 - Making one pastor the face of the ask. The 2016 record, in later stages, shows the cost of that. A small group can carry a brief.
 - Party colours, insults, or a surprise audience. Those are not "community care," and they give an official a reason to answer the theatre instead of the shortage.

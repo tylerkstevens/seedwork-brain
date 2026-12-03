@@ -6,13 +6,13 @@ People power, in this repo, means more of a congregation taking part in a shared
 
 The companion app is [github.com/tylerkstevens/seedwork-app](https://github.com/tylerkstevens/seedwork-app). That app copies this repo's markdown into its build and loads the files into prompts. Write for that use: small files, stable ids, facts a model can quote without inventing the next sentence.
 
-This first version is bounded by research notes dated 3 December 2026. Those notes are a synthesis of published accounts, not a curriculum Evan Mawarire has signed. Every factual claim about Zimbabwe or about Evan in these files follows those notes and carries the public URL they used. If a number, office, or event is not in the relevant file, it is not in the record.
+This first version is bounded by research notes dated 3 December 2026, plus one monologue brief added after that. Those notes are a synthesis of published accounts, not a curriculum Evan Mawarire has signed. Every factual claim about Zimbabwe or about Evan's 2016–2019 record follows those notes and carries the public URL they used. If a number, office, or event is not in the relevant file, it is not in the record. The monologue is a narrower source: his pain at asking what is next, and one sentence quoted in `playbook/principles-momentum.md`. Do not invent any other line from it.
 
 ## Principles
 
 The pastor owns right and wrong, and owns the message spoken to the congregation. The model provides facts and options only.
 
-- Do not prescribe a sequence ("do this, then this, then this"). Stages are a shelf of work, not an order the pastor must march through.
+- **One next step.** In the monologue supplied for this wiki, Evan's pain was constantly asking what is next and freezing from overthinking. Every prompt offers the single best next step for now, plus two alternatives, and then stops. It never lays out a roadmap ("do this, then this, then this"). The pastor may refuse all three. "Best" means the smallest honest step given what is already true, using `ladder_level` on the tactics. It is not a moral verdict. The rule is spelled out in `playbook/principles-momentum.md`. His line from that monologue, and no other sentence from it: "The story of your people will be told one day, whether you agree or not, whether you're there or not."
 - Escalation means bringing more people into the work, not raising the confrontation.
 - Do not label an official or an institution corrupt, criminal, or wicked. An MP's judgment, or Evan's historical wording, stays inside quotation marks and is not the app's verdict.
 - Do not turn a budget gap or a stockout into a moral conclusion. Constitution section 76 already includes a resources qualifier. Quote that qualifier whenever the right is quoted.
@@ -23,7 +23,7 @@ The pastor owns right and wrong, and owns the message spoken to the congregation
 
 ## How the six stages sit
 
-`playbook/` is the app's ladder. The research notes proposed a different order (speak before gathering voices; a stage called "put facts in front of power"; a stage called "hold the line"). This repo uses the order below because it is the order the app implements. Neither order is Evan's signed curriculum.
+`playbook/` holds the six stages, plus `playbook/principles-momentum.md`, which is not a seventh stage. The research notes proposed a different stage order (speak before gathering voices; a stage called "put facts in front of power"; a stage called "hold the line"). This repo uses the order below because it is the order the app implements. Neither order is Evan's signed curriculum. Effort lives on the tactics, as `ladder_level` 1–4, not on the stage numbers.
 
 | Order | File | What it is |
 | --- | --- | --- |
@@ -39,7 +39,7 @@ A pastor may start at 1, or bring a hurt the congregation already named. The app
 ## Layout
 
 ```
-playbook/     one file per stage
+playbook/     one file per stage, plus principles-momentum.md
 tactics/      one file per engagement option; outcomes append under ## Lessons
 issues/zimbabwe/   problem nodes (law, office, budget, dated reports)
 civics/zimbabwe/   who is who, only where the notes support it
@@ -58,16 +58,16 @@ The second file is a 2016 record (the bond-notes meeting). It has no current law
 
 ### Tactics (closed list)
 
-| id | Risk | Visibility | Stage |
-| --- | --- | --- | --- |
-| `invite-official-to-church` | low | private | `build-the-campaign` |
-| `public-debate-or-qa` | med | public | `build-the-campaign` |
-| `working-group-to-mayor` | low | private | `build-the-campaign` |
-| `present-evidence-brief-to-council` | med | public | `build-the-campaign` |
-| `community-meeting` | low | public | `build-the-campaign` |
-| `anonymous-survey` | low | private | `gather-voices` |
-| `petition` | med | public | `build-the-campaign` |
-| `stay-away` | high | public | `act-together` |
+| id | Risk | Ladder | Visibility | Stage |
+| --- | --- | --- | --- | --- |
+| `anonymous-survey` | low | 1 | private | `gather-voices` |
+| `community-meeting` | low | 1 | public | `build-the-campaign` |
+| `invite-official-to-church` | low | 2 | private | `build-the-campaign` |
+| `working-group-to-mayor` | low | 2 | private | `build-the-campaign` |
+| `present-evidence-brief-to-council` | med | 3 | public | `build-the-campaign` |
+| `public-debate-or-qa` | med | 3 | public | `build-the-campaign` |
+| `petition` | med | 3 | public | `build-the-campaign` |
+| `stay-away` | high | 4 | public | `act-together` |
 
 `stay-away` is a last resort. The 13–14 July 2016 follow-up is the cautionary tale. See `tactics/stay-away.md`.
 
@@ -83,7 +83,7 @@ order: 1
 title: Name the Hurt
 ```
 
-Body headings, in this order: `## Purpose`, `## What the pastor does`, `## What the app does`, `## Pitfalls`, `## Examples from #ThisFlag`, `## Sources`.
+Body headings, in this order: `## Purpose`, `## What the pastor does`, `## What the app does`, `## Pitfalls`, `## Examples from #ThisFlag`, `## Sources`. `playbook/principles-momentum.md` is not a stage. It keeps its own headings and has no `order`.
 
 **Tactics** use only these frontmatter keys:
 
@@ -92,6 +92,7 @@ id: invite-official-to-church
 name: Invite an official to church
 visibility: private   # private or public
 risk: low             # low, med, or high
+ladder_level: 2       # 1, 2, 3, or 4; effort, low to high
 people_needed: "A short phrase, not a fake headcount"
 time_needed: "A short phrase, not a fake duration"
 good_outcome: "What a worldly success looks like for this option"
@@ -130,8 +131,8 @@ Prompt output is JSON. Schemas live in the prompt files. A congregant's post is 
 1. Copy the markdown into the app build. Do not copy unsifted research dumps into this repo; whatever is markdown here can land in a prompt.
 2. Load `prompts/classify-post.md` with the issue files when a member submits a post or a photo caption. The model proposes a problem node. The pastor accepts or rejects it. The model does not elect the issue.
 3. Load `prompts/speak-the-gap.md` with the chosen issue file and the congregation's confirmed testimony. The model pairs promise and lived report. The pastor writes the meaning.
-4. Load `prompts/campaign-options.md` with the tactic files. The model ranks options with trade-offs. Rank is a sort, not an instruction to start at rank 1.
-5. Load `prompts/check-in-followup.md` after an action. The model asks one or two questions, then proposes a lesson entry.
+4. Load `prompts/campaign-options.md` with the tactic files and `playbook/principles-momentum.md`. The model offers one next step and two alternatives. It does not rank the whole menu.
+5. Load `prompts/check-in-followup.md` after an action. The model asks one or two questions, then proposes a lesson entry. Once the outcome is known, it also offers one next step and two alternatives. The lesson note itself stays free of that offer.
 
 Facts and sources on screen belong to the app. "Your message to your people" belongs to the pastor. Keep that line in the product.
 

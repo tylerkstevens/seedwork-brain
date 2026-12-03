@@ -3,6 +3,7 @@ id: stay-away
 name: Stay-away (last resort)
 visibility: public
 risk: high
+ladder_level: 4
 people_needed: "A public much wider than one church, already able to give up that day's income"
 time_needed: "A single day can be called quickly; a second call days later failed in July 2016"
 good_outcome: "Only in the record's own terms: people freely stayed home, the day stayed peaceful, and the named problem later drew a reply. Seedwork does not set this as a goal."
