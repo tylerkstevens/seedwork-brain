@@ -164,3 +164,28 @@ A local result ("our clinic received tablets") must not be written back into `is
 ## What this repo will not grow into
 
 Mesh networking, a national Steward directory, wallets, and a legal strategy for suing under section 76 are out of scope. The research notes say they are not a legal opinion. Safety notes in the tactic files are sourced history, not bravado and not legal advice.
+
+## Simulated history (schema v2)
+
+`demo/history/` is **fiction for a pitch**: a simulated history of Hills Community Church (a made-up church in a Harare high-density suburb). It is not a source and must not be cited from `issues/` or `playbook/examples/`. Real, sourced cases live only in `playbook/examples/`.
+
+- 40 seeds, 660 voices, 8 Jan 2024 to 3 Dec 2026. No date is after 3 Dec 2026. Stats and timeline: `demo/history/stats.md`, `timeline.md`, `index.md`; per-seed stories in `demo/history/seeds/`.
+- **`demo/history/export.json`** is the machine-readable bundle (`schema_version` **2**, `simulated: true`, `do_not_cite_as_fact: true`). `voices.jsonl` is the same voice rows, one per line. The field-by-field schema is `demo/history/SCHEMA.md`.
+- **Model (v2):** a seed has one **harvest goal** (the problem actually fixed; a letter, meeting or promise is not a harvest). Growth is an ordered list of **milestones**, each with 1-4 tasks tagged **Easy / Medium / Bigger**. Loop: the brain proposes the next milestone and tasks; the Steward approves or edits; Cultivators sign up ("I'm in"); the Steward marks the milestone done. Version 1 stored a flat `steps[]` list; v2 replaced it with `harvest_goal`, `milestones[]` and `tasks[].signups`.
+- The milestone templates and effort tags are in **`playbook/milestone-library.md`**; when a seed counts as done, fallow or replanted is in **`playbook/harvest-criteria.md`**; the next-step offers by stage are in `playbook/step-library.md`; the short-offer rule (Evan's "what is next?" pain) is `playbook/principles-momentum.md`.
+- Whole-file numbers: 40 seeds (15 harvested, 8 partial, 5 failed, 5 abandoned, 7 active), 237 milestones done. **The pitch deck uses a one-year slice** (1 Dec 2025 to 3 Dec 2026: 16 seeds, 231 voices, 105 hands, 74 milestones, 3 wins; neighbours did 140 tasks, the Steward 74), computed by the app, not stored here.
+
+## How the app vendors this repo
+
+[`seedwork-app`](https://github.com/tylerkstevens/seedwork-app) uses two copies of this repo:
+
+1. `scripts/pull-brain.mjs` runs before `npm run dev` and `npm run build`. It clones this repo and copies the markdown under `playbook/`, `tactics/`, `issues/`, `civics/`, `prompts/`, `lessons/` (plus this README) into the app's `/brain`. If the clone fails or those folders hold no markdown it falls back to the app's own `/brain-seed`. (Until this repo's default branch has that content, the app builds from `brain-seed`.)
+2. `demo/history/export.json` is **copied by hand** into the app as `demo/history/export.json`. The app reads that file only. It filters it to the one-year window in `lib/import-history.ts` (`WINDOW_START` = 1 Dec 2025). When you change the schema or regenerate the history here, copy the new `export.json` (and `SCHEMA.md`) into the app and re-run its UX tests (`npm run test:ux`).
+
+Prompt outputs are JSON; their schemas live in the files under `prompts/`.
+
+## Handoff
+
+Seedwork is the app built at the Human Rights Foundation / AI Hack for Freedom IV hackathon (3-4 Dec 2026). **Pitch: Fri 4 Dec 2026, 1:00 PM Pacific, 7 minutes, hard cutoff.** For the full picture (problem statement, team, decisions, what clicked, deck, what's left) read **[`HANDOFF.md` in seedwork-app](https://github.com/tylerkstevens/seedwork-app/blob/main/HANDOFF.md)** and its `docs/` folder (decision log, pitch strategy, red-team Q&A, interview transcripts). This repo stays separate from the app on purpose: it is data (the knowledge wiki and the simulated history); the app vendors what it needs.
+
+Keep secrets out of this repo. No API keys, tokens or `.env` values.
