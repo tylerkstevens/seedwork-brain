@@ -5,35 +5,86 @@ title: Mabvuku tap days
 church: Hills Community Church
 place: Harare high-density suburb
 topic: clean-water
-area: Mabvuku
+area: "Mabvuku"
 status: harvested
 started: 2026-01-12
 closed: 2026-05-15
-cultivators: 109
+model: milestones
 ---
 
 **SIMULATED DEMO DATA.** Not a real church, not real people, not a source. Do not cite this file as fact.
 
 # Mabvuku tap days
 
-Win line: Tap water arrives on both promised days for four weeks.
+**Harvest goal:** The Mabvuku taps run clear on the published days and keep doing so. That street is not dry.
 
-## Stages
-- **seed** (2026-01-12): Win line written.
-- **sprout** (2026-01-26): 21 dated voices grouped.
-- **plant** (2026-02-09): One office, one question.
-- **harvest** (2026-05-15): Result recorded. Not a moral verdict.
+Growth is the milestones below. Harvest is only the last line, and only if the goal is met on the ground.
 
-## Steps taken
-- 2026-01-14: Name the tap days that failed. Simulated step. Grounded in the issue file, not a real church log.
-- 2026-01-21: Gather ten dated reports. Simulated step. Grounded in the issue file, not a real church log.
-- 2026-01-28: Check the schedule against the street. Simulated step. Grounded in the issue file, not a real church log.
-- 2026-02-04: Ask the ward councillor to table it. Simulated step. Grounded in the issue file, not a real church log.
+## Milestones
 
-## What happened?
-- 2026-02-21 — `partly`: The office answered. Cultivators had not yet checked the street.
-- 2026-05-15 — `worked`: Cultivators confirmed the win line.
+### 1. Voices reach the steward
+- When: 2026-01-12 → 2026-01-16
+- Flag: AI proposed; steward approved
+- What happened? `worked` — The first voices, named and dated.
+- Tasks:
+  - Send a dated note of what failed — **Easy** — 1 signed up (Tari 125 (demo)) — done
+  - Name the street or the clinic — **Easy** — 1 signed up (Nyasha 126 (demo)) — done
 
-Cultivator signups recorded in this demo: **109**.
+### 2. Plant the seed and notify the people who raised it
+- When: 2026-01-19 → 2026-01-24
+- Flag: AI proposed; steward approved
+- What happened? `worked` — Marked done. Later milestones in a growing seed carry more names than the first one.
+- Tasks:
+  - Tell each person the harvest goal — **Easy** — 1 signed up (Gamuchirai 127 (demo)) — done
+  - Agree the goal in one sentence — **Medium** — 1 signed up (Rudo 128 (demo)) — done
 
-Grounded in the public issue files under `issues/zimbabwe/`. Outcomes here are invented for the pitch.
+### 3. Gather evidence
+- When: 2026-01-27 → 2026-02-02
+- Flag: Steward edited; steward approved
+- What happened? `worked` — Marked done. Later milestones in a growing seed carry more names than the first one.
+- Tasks:
+  - Send a dated photo — **Easy** — 1 signed up (Tendai 129 (demo)) — done
+  - Count the households affected — **Easy** — 1 signed up (Nyasha 130 (demo)) — done
+
+### 4. First meeting in the church hall
+- When: 2026-02-05 → 2026-02-12
+- Flag: AI proposed; steward approved
+- What happened? `worked` — Marked done. Later milestones in a growing seed carry more names than the first one.
+- Tasks:
+  - Attend the hall meeting — **Medium** — 1 signed up (Farai 131 (demo)) — done
+  - Bring one photo or one date — **Easy** — 1 signed up (Chipo 132 (demo)) — done
+
+### 5. Write the report and submit it
+- When: 2026-02-15 → 2026-02-23
+- Flag: AI proposed; steward approved
+- What happened? `worked` — Marked done. Later milestones in a growing seed carry more names than the first one.
+- Tasks:
+  - Draft the one-page letter — **Medium** — 1 signed up (Tariro 133 (demo)) — done
+  - Hand it to the councillor or the office — **Bigger** — 1 signed up (Kuda 134 (demo)) — done
+
+### 6. Meeting with the councillor or the office
+- When: 2026-02-26 → 2026-03-02
+- Flag: Steward edited; steward approved
+- What happened? `worked` — Marked done. Later milestones in a growing seed carry more names than the first one.
+- Tasks:
+  - Join the delegation — **Bigger** — 2 signed up (Tsitsi 135 (demo), Simba 136 (demo)) — done
+  - Take notes of what was promised — **Medium** — 2 signed up (Tatenda 137 (demo), Munya 138 (demo)) — done
+
+### 7. Check the promised fix
+- When: 2026-03-05 → 2026-03-10
+- Flag: AI proposed; steward approved
+- What happened? `worked` — Marked done. Later milestones in a growing seed carry more names than the first one.
+- Tasks:
+  - Look on the promised day — **Easy** — 2 signed up (Blessing 139 (demo), Tanaka 140 (demo)) — done
+  - Send a photo of the site — **Easy** — 2 signed up (Anesu 141 (demo), Tadiwa 142 (demo)) — done
+
+### 8. Confirm the fix on the ground
+- When: 2026-03-13 → 2026-05-15
+- Flag: AI proposed; steward approved
+- What happened? `worked` — Cultivators checked Mabvuku. The harvest goal is met. The problem is fixed, not only promised.
+- Tasks:
+  - Two cultivators check a week later — **Medium** — 2 signed up (Rufaro 143 (demo), Panashe 144 (demo)) — done
+  - Say whether the harvest goal is met — **Easy** — 2 signed up (Tinashe 145 (demo), Vimbai 146 (demo)) — done
+
+Harvest recorded 2026-05-15. The problem this seed named is fixed in this fiction.
+

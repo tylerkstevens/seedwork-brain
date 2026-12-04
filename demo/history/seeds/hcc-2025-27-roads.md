@@ -5,36 +5,57 @@ title: Hopley clinic road
 church: Hills Community Church
 place: Harare high-density suburb
 topic: roads-potholes
-area: Hopley
+area: "Hopley"
 status: failed
 started: 2025-03-03
-closed: 2025-05-12
-cultivators: 67
+closed: 2025-04-14
+model: milestones
 ---
 
 **SIMULATED DEMO DATA.** Not a real church, not real people, not a source. Do not cite this file as fact.
 
 # Hopley clinic road
 
-Win line: One hole nearest the clinic is still filled after rain.
+**Harvest goal:** The named road in Hopley is repaired and still passable after one rain.
 
-## Stages
-- **seed** (2025-03-03): Win line written.
-- **sprout** (2025-03-17): 13 dated voices grouped.
-- **plant** (2025-03-31): One office, one question.
-- **harvest** (2025-05-12): Result recorded. Not a moral verdict.
+Growth is the milestones below. Harvest is only the last line, and only if the goal is met on the ground.
 
-## Steps taken
-- 2025-03-05: List three streets, not the whole city. Simulated step. Grounded in the issue file, not a real church log.
-- 2025-03-12: Note dust or the clinic road. Simulated step. Grounded in the issue file, not a real church log.
-- 2025-03-19: Hand the list to the councillor. Simulated step. Grounded in the issue file, not a real church log.
+## Milestones
 
-## What happened?
-- 2025-05-12 — `didn't`: The ask was made or started, and the win line was missed.
+### 1. Voices reach the steward
+- When: 2025-03-03 → 2025-03-07
+- Flag: Steward edited; steward approved
+- What happened? `worked` — The first voices, named and dated.
+- Tasks:
+  - Send a dated note of what failed — **Easy** — 1 signed up (Tawanda 057 (demo)) — done
 
-Cultivator signups recorded in this demo: **67**.
+### 2. Plant the seed and notify the people who raised it
+- When: 2025-03-10 → 2025-03-15
+- Flag: AI proposed; steward approved
+- What happened? `worked` — Marked done. Later milestones in a growing seed carry more names than the first one.
+- Tasks:
+  - Tell each person the harvest goal — **Easy** — 1 signed up (Rutendo 058 (demo)) — done
 
-## Fallow
-Rested 2025-03-23 to 2025-04-22. Rains made a second push pointless, or the only notes were undated. Rested on purpose.
+### 3. Gather evidence
+- When: 2025-03-18 → 2025-03-24
+- Flag: AI proposed; steward approved
+- What happened? `worked` — Marked done. Later milestones in a growing seed carry more names than the first one.
+- Tasks:
+  - Send a dated photo — **Easy** — 1 signed up (Tinotenda 059 (demo)) — done
 
-Grounded in the public issue files under `issues/zimbabwe/`. Outcomes here are invented for the pitch.
+### 4. First meeting in the church hall
+- When: 2025-03-27 → 2025-04-03
+- Flag: Steward edited; steward approved
+- What happened? `worked` — Marked done. Later milestones in a growing seed carry more names than the first one.
+- Tasks:
+  - Attend the hall meeting — **Medium** — 1 signed up (Yamurai 060 (demo)) — done
+
+### 5. Write the report and submit it
+- When: 2025-04-06 → 2025-04-14
+- Flag: AI proposed; steward approved
+- What happened? `didn't` — The letter or the meeting did not move the fault. The seed stops short of harvest.
+- Tasks:
+  - Draft the one-page letter — **Medium** — 1 signed up (Tari 061 (demo)) — done
+
+No harvest. The goal was not met.
+

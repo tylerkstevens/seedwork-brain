@@ -7,15 +7,15 @@ updated: 2026-12-04
 
 # When a seed is done, fallow, or replanted
 
-The Steward decides. The app shows the test below and one next step. It does not declare the moral meaning.
+The Steward decides. The brain proposes the next milestone. The steward approves it. The app does not declare the moral meaning.
 
-A seed is one shared problem, in the four stages in the README: seed, sprout, plant, harvest.
+A seed has one **harvest goal**: the problem fully fixed. A repaired road. A sewer line that stays dry. Medicine on the shelf a week later. Growth is the milestones in `playbook/milestone-library.md`. A finished milestone is a notch. It is not the harvest.
 
 ## Done
 
-A seed is done only when both are true.
+A seed is harvested only when both are true.
 
-1. **The win line was met.** The win line is the checkable sentence written at the start. Examples of a real win line: municipal water on the days the council published; a named sewer burst repaired and still not flowing a week later; the named medicine present at the named clinic; a council ambulance actually moving a patient from that clinic; a child who had been sent home sitting in class. An official speech, a budget line, a court order, and a fine are evidence. They are not, by themselves, the win line.
+1. **The harvest goal is met.** The road is repaired, the line is fixed, the clinic has the medicine, the learner is in class. An official speech, a budget line, a court order, a fine, and a meeting are milestones. They are not the harvest.
 2. **Cultivators confirm it.** At least some of the people who live the problem say the change is real, with a date. An announcement that Cultivators contradict is not confirmation.
 
 Write a lesson (`worked`) and stop offering next steps for that seed. Do not delete the file. The story still has to be tellable if the Steward is away.
@@ -48,6 +48,6 @@ Signs already in the record:
 - A court order for named people, and demolitions of others afterward (`st-martins-consent-order-2025`).
 - A utility saying scheduled cuts have ended, and the same suburbs reporting hours without power (`zesa-faults-october-2026`).
 
-Replant means one new next step from the documented walk-back: usually verify the walk-back with dates, then one letter or one meeting that cites the earlier promise. It does not mean the rest of the ladder, and it does not mean a stay-away.
+Replant means going back to evidence: new dates, then one letter or one meeting that cites the earlier promise. The brain proposes that next milestone. It does not lay out the rest of the path, and it does not propose a stay-away.
 
 If the walk-back is only a rumour, it is not a replant. Gather one dated report first.

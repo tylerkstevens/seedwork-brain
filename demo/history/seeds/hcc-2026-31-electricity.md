@@ -5,33 +5,59 @@ title: Glen Norah feeder faults
 church: Hills Community Church
 place: Harare high-density suburb
 topic: electricity-outages
-area: Glen Norah
+area: "Glen Norah"
 status: failed
 started: 2026-01-26
-closed: 2026-04-10
-cultivators: 95
+closed: 2026-03-09
+model: milestones
 ---
 
 **SIMULATED DEMO DATA.** Not a real church, not real people, not a source. Do not cite this file as fact.
 
 # Glen Norah feeder faults
 
-Win line: The feeder number is logged with ZETDC and a reply date is set.
+**Harvest goal:** The Glen Norah feeder is repaired. Those houses stay on through the evening.
 
-## Stages
-- **seed** (2026-01-26): Win line written.
-- **sprout** (2026-02-09): 19 dated voices grouped.
-- **plant** (2026-02-23): One office, one question.
-- **harvest** (2026-04-10): Result recorded. Not a moral verdict.
+Growth is the milestones below. Harvest is only the last line, and only if the goal is met on the ground.
 
-## Steps taken
-- 2026-01-28: Separate faults from load-shedding. Simulated step. Grounded in the issue file, not a real church log.
-- 2026-02-04: Log hours without power. Simulated step. Grounded in the issue file, not a real church log.
-- 2026-02-11: Give ZETDC the feeder if known. Simulated step. Grounded in the issue file, not a real church log.
+## Milestones
 
-## What happened?
-- 2026-04-10 — `didn't`: The ask was made or started, and the win line was missed.
+### 1. Voices reach the steward
+- When: 2026-01-26 → 2026-01-30
+- Flag: Steward edited; steward approved
+- What happened? `worked` — The first voices, named and dated.
+- Tasks:
+  - Send a dated note of what failed — **Easy** — 1 signed up (Yamurai 060 (demo)) — done
 
-Cultivator signups recorded in this demo: **95**.
+### 2. Plant the seed and notify the people who raised it
+- When: 2026-02-02 → 2026-02-07
+- Flag: AI proposed; steward approved
+- What happened? `worked` — Marked done. Later milestones in a growing seed carry more names than the first one.
+- Tasks:
+  - Tell each person the harvest goal — **Easy** — 1 signed up (Tari 061 (demo)) — done
 
-Grounded in the public issue files under `issues/zimbabwe/`. Outcomes here are invented for the pitch.
+### 3. Gather evidence
+- When: 2026-02-10 → 2026-02-16
+- Flag: AI proposed; steward approved
+- What happened? `worked` — Marked done. Later milestones in a growing seed carry more names than the first one.
+- Tasks:
+  - Send a dated photo — **Easy** — 1 signed up (Nyasha 062 (demo)) — done
+
+### 4. First meeting in the church hall
+- When: 2026-02-19 → 2026-02-26
+- Flag: Steward edited; steward approved
+- What happened? `worked` — Marked done. Later milestones in a growing seed carry more names than the first one.
+- Tasks:
+  - Attend the hall meeting — **Medium** — 1 signed up (Gamuchirai 063 (demo)) — done
+
+### 5. Write the report and submit it
+- When: 2026-03-01 → 2026-03-09
+- Flag: AI proposed; steward approved
+- What happened? `didn't` — The letter or the meeting did not move the fault. The seed stops short of harvest.
+- Tasks:
+  - Draft the one-page letter — **Medium** — 1 signed up (Rudo 064 (demo)) — done
+
+**Fallow:** 2026-02-02 to 2026-03-09. Rested. The next push would have been noise. The file stayed.
+
+No harvest. The goal was not met.
+

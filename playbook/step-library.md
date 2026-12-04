@@ -7,7 +7,7 @@ updated: 2026-12-04
 
 # Next steps by seed stage
 
-Each step is one thing a Steward might do now. It is not a sequence. The app still offers one next step and two alternatives. The example is a real case in `playbook/examples/`. Where no case matches, the gap is stated.
+The unit of growth is a **milestone** with one to four tasks. Templates, effort tags (Easy, Medium, Bigger), and when to escalate are in `playbook/milestone-library.md`. This file is the same work, grouped by the older stage names. The brain still proposes one next milestone, not the whole path. Examples are real cases in `playbook/examples/`. Simulated Hills seeds are not examples.
 
 ## seed
 

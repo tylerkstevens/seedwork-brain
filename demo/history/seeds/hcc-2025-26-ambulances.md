@@ -5,33 +5,38 @@ title: Highfield clinic transfer
 church: Hills Community Church
 place: Harare high-density suburb
 topic: ambulances
-area: Highfield
+area: "Highfield"
 status: abandoned
 started: 2025-01-20
-closed: 2025-03-15
-cultivators: 60
+closed: 2025-02-01
+model: milestones
 ---
 
 **SIMULATED DEMO DATA.** Not a real church, not real people, not a source. Do not cite this file as fact.
 
 # Highfield clinic transfer
 
-Win line: The levy question is on a committee agenda.
+**Harvest goal:** A council ambulance can take a patient from the Highfield clinic. Families are not left to find a kombi.
 
-## Stages
-- **seed** (2025-01-20): Win line written.
-- **sprout** (2025-02-03): 12 dated voices grouped.
-- **plant** (2025-02-17): One office, one question.
-- **harvest** (2025-03-15): Result recorded. Not a moral verdict.
+Growth is the milestones below. Harvest is only the last line, and only if the goal is met on the ground.
 
-## Steps taken
-- 2025-01-22: Write the win line as a published fleet number. Simulated step. Grounded in the issue file, not a real church log.
-- 2025-01-29: Collect transfer waits with dates. Simulated step. Grounded in the issue file, not a real church log.
-- 2025-02-05: Go with the councillor to the health committee. Simulated step. Grounded in the issue file, not a real church log.
+## Milestones
 
-## What happened?
-- 2025-03-15 — `didn't`: The seed was rested before a full ask. People were tired or the notes were too thin.
+### 1. Voices reach the steward
+- When: 2025-01-20 → 2025-01-24
+- Flag: AI proposed; steward approved
+- What happened? `worked` — The first voices, named and dated.
+- Tasks:
+  - Send a dated note of what failed — **Easy** — 1 signed up (Simba 040 (demo)) — done
 
-Cultivator signups recorded in this demo: **60**.
+### 2. Plant the seed and notify the people who raised it
+- When: 2025-01-27 → 2025-02-01
+- Flag: Steward edited; steward approved
+- What happened? `didn't` — Notes were too thin, or people could not continue. Rested. Not a harvest.
+- Tasks:
+  - Tell each person the harvest goal — **Easy** — 1 signed up (Tatenda 041 (demo)) — done
 
-Grounded in the public issue files under `issues/zimbabwe/`. Outcomes here are invented for the pitch.
+**Fallow:** 2025-01-27 to 2025-02-01. Rested. The next push would have been noise. The file stayed.
+
+No harvest. The goal was not met.
+

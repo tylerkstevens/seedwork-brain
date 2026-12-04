@@ -5,36 +5,38 @@ title: Glen View sewer burst
 church: Hills Community Church
 place: Harare high-density suburb
 topic: sewage
-area: Glen View
+area: "Glen View"
 status: abandoned
 started: 2024-11-11
-closed: 2025-01-03
-cultivators: 53
+closed: 2024-11-23
+model: milestones
 ---
 
 **SIMULATED DEMO DATA.** Not a real church, not real people, not a source. Do not cite this file as fact.
 
 # Glen View sewer burst
 
-Win line: Each burst has a street and a date in one shared list.
+**Harvest goal:** The broken sewer line in Glen View is repaired and stays dry for two weeks, including after rain.
 
-## Stages
-- **seed** (2024-11-11): Win line written.
-- **sprout** (2024-11-25): 10 dated voices grouped.
-- **plant** (2024-12-09): One office, one question.
-- **harvest** (2025-01-03): Result recorded. Not a moral verdict.
+Growth is the milestones below. Harvest is only the last line, and only if the goal is met on the ground.
 
-## Steps taken
-- 2024-11-13: Name the street. Simulated step. Grounded in the issue file, not a real church log.
-- 2024-11-20: Photograph the burst with a date. Simulated step. Grounded in the issue file, not a real church log.
-- 2024-11-27: Log it with Harare Water. Simulated step. Grounded in the issue file, not a real church log.
+## Milestones
 
-## What happened?
-- 2025-01-03 — `didn't`: The seed was rested before a full ask. People were tired or the notes were too thin.
+### 1. Voices reach the steward
+- When: 2024-11-11 → 2024-11-15
+- Flag: AI proposed; steward approved
+- What happened? `worked` — The first voices, named and dated.
+- Tasks:
+  - Send a dated note of what failed — **Easy** — 1 signed up (Tafadzwa 020 (demo)) — done
 
-Cultivator signups recorded in this demo: **53**.
+### 2. Plant the seed and notify the people who raised it
+- When: 2024-11-18 → 2024-11-23
+- Flag: AI proposed; steward approved
+- What happened? `didn't` — Notes were too thin, or people could not continue. Rested. Not a harvest.
+- Tasks:
+  - Tell each person the harvest goal — **Easy** — 1 signed up (Netsai 021 (demo)) — done
 
-## Fallow
-Rested 2024-12-01 to 2024-12-31. Rains made a second push pointless, or the only notes were undated. Rested on purpose.
+**Fallow:** 2024-11-18 to 2024-11-23. Rested. The next push would have been noise. The file stayed.
 
-Grounded in the public issue files under `issues/zimbabwe/`. Outcomes here are invented for the pitch.
+No harvest. The goal was not met.
+

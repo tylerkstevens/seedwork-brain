@@ -5,35 +5,86 @@ title: Glen View clinic shelf
 church: Hills Community Church
 place: Harare high-density suburb
 topic: health-medicine-shortages
-area: Glen View
+area: "Glen View"
 status: harvested
 started: 2025-07-14
 closed: 2025-11-13
-cultivators: 102
+model: milestones
 ---
 
 **SIMULATED DEMO DATA.** Not a real church, not real people, not a source. Do not cite this file as fact.
 
 # Glen View clinic shelf
 
-Win line: Cultivators confirm the named tablets are present two weeks after the letter.
+**Harvest goal:** The named essential medicine is on the shelf at the Glen View clinic and is still there on a second check.
 
-## Stages
-- **seed** (2025-07-14): Win line written.
-- **sprout** (2025-07-28): 20 dated voices grouped.
-- **plant** (2025-08-11): One office, one question.
-- **harvest** (2025-11-13): Result recorded. Not a moral verdict.
+Growth is the milestones below. Harvest is only the last line, and only if the goal is met on the ground.
 
-## Steps taken
-- 2025-07-16: Name one missing item. Simulated step. Grounded in the issue file, not a real church log.
-- 2025-07-23: Anonymised count for the month. Simulated step. Grounded in the issue file, not a real church log.
-- 2025-07-30: Pair it with section 76, including subsection 4. Simulated step. Grounded in the issue file, not a real church log.
-- 2025-08-06: Ask City Health what was ordered from NatPharm. Simulated step. Grounded in the issue file, not a real church log.
+## Milestones
 
-## What happened?
-- 2025-08-23 — `partly`: The office answered. Cultivators had not yet checked the street.
-- 2025-11-13 — `worked`: Cultivators confirmed the win line.
+### 1. Voices reach the steward
+- When: 2025-07-14 → 2025-07-18
+- Flag: Steward edited; steward approved
+- What happened? `worked` — The first voices, named and dated.
+- Tasks:
+  - Send a dated note of what failed — **Easy** — 1 signed up (Tatenda 105 (demo)) — done
+  - Name the street or the clinic — **Easy** — 1 signed up (Munya 106 (demo)) — done
 
-Cultivator signups recorded in this demo: **102**.
+### 2. Plant the seed and notify the people who raised it
+- When: 2025-07-21 → 2025-07-26
+- Flag: AI proposed; steward approved
+- What happened? `worked` — Marked done. Later milestones in a growing seed carry more names than the first one.
+- Tasks:
+  - Tell each person the harvest goal — **Easy** — 1 signed up (Blessing 107 (demo)) — done
+  - Agree the goal in one sentence — **Medium** — 1 signed up (Tanaka 108 (demo)) — done
 
-Grounded in the public issue files under `issues/zimbabwe/`. Outcomes here are invented for the pitch.
+### 3. Gather evidence
+- When: 2025-07-29 → 2025-08-04
+- Flag: AI proposed; steward approved
+- What happened? `worked` — Marked done. Later milestones in a growing seed carry more names than the first one.
+- Tasks:
+  - Send a dated photo — **Easy** — 1 signed up (Anesu 109 (demo)) — done
+  - Count the households affected — **Easy** — 1 signed up (Tadiwa 110 (demo)) — done
+
+### 4. First meeting in the church hall
+- When: 2025-08-07 → 2025-08-14
+- Flag: Steward edited; steward approved
+- What happened? `worked` — Marked done. Later milestones in a growing seed carry more names than the first one.
+- Tasks:
+  - Attend the hall meeting — **Medium** — 1 signed up (Rufaro 111 (demo)) — done
+  - Bring one photo or one date — **Easy** — 1 signed up (Panashe 112 (demo)) — done
+
+### 5. Write the report and submit it
+- When: 2025-08-17 → 2025-08-25
+- Flag: AI proposed; steward approved
+- What happened? `worked` — Marked done. Later milestones in a growing seed carry more names than the first one.
+- Tasks:
+  - Draft the one-page letter — **Medium** — 1 signed up (Tinashe 113 (demo)) — done
+  - Hand it to the councillor or the office — **Bigger** — 1 signed up (Vimbai 114 (demo)) — done
+
+### 6. Meeting with the councillor or the office
+- When: 2025-08-28 → 2025-09-01
+- Flag: AI proposed; steward approved
+- What happened? `worked` — Marked done. Later milestones in a growing seed carry more names than the first one.
+- Tasks:
+  - Join the delegation — **Bigger** — 2 signed up (Shamiso 115 (demo), Tafadzwa 116 (demo)) — done
+  - Take notes of what was promised — **Medium** — 2 signed up (Netsai 117 (demo), Tapiwa 118 (demo)) — done
+
+### 7. Check the promised fix
+- When: 2025-09-04 → 2025-09-09
+- Flag: Steward edited; steward approved
+- What happened? `worked` — Marked done. Later milestones in a growing seed carry more names than the first one.
+- Tasks:
+  - Look on the promised day — **Easy** — 2 signed up (Kudzai 119 (demo), Makanaka 120 (demo)) — done
+  - Send a photo of the site — **Easy** — 2 signed up (Tawanda 121 (demo), Rutendo 122 (demo)) — done
+
+### 8. Confirm the fix on the ground
+- When: 2025-09-12 → 2025-11-13
+- Flag: AI proposed; steward approved
+- What happened? `worked` — Cultivators checked Glen View. The harvest goal is met. The problem is fixed, not only promised.
+- Tasks:
+  - Two cultivators check a week later — **Medium** — 2 signed up (Tinotenda 123 (demo), Yamurai 124 (demo)) — done
+  - Say whether the harvest goal is met — **Easy** — 2 signed up (Tari 125 (demo), Nyasha 126 (demo)) — done
+
+Harvest recorded 2025-11-13. The problem this seed named is fixed in this fiction.
+

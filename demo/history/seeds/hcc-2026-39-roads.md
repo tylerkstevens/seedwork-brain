@@ -5,32 +5,38 @@ title: Kuwadzana clinic road
 church: Hills Community Church
 place: Harare high-density suburb
 topic: roads-potholes
-area: Kuwadzana
+area: "Kuwadzana"
 status: active
 started: 2026-11-16
 closed: 
-cultivators: 151
+model: milestones
 ---
 
 **SIMULATED DEMO DATA.** Not a real church, not real people, not a source. Do not cite this file as fact.
 
 # Kuwadzana clinic road
 
-Win line: The three worst streets are on the ward works list.
+**Harvest goal:** The named road in Kuwadzana is repaired and still passable after one rain.
 
-## Stages
-- **seed** (2026-11-16): Win line written.
-- **sprout** (2026-11-30): 30 dated voices grouped.
-- **plant** (2026-12-14): One office, one question.
+Growth is the milestones below. Harvest is only the last line, and only if the goal is met on the ground.
 
-## Steps taken
-- 2026-11-18: List three streets, not the whole city. Simulated step. Grounded in the issue file, not a real church log.
-- 2026-11-25: Note dust or the clinic road. Simulated step. Grounded in the issue file, not a real church log.
-- 2026-12-02: Hand the list to the councillor. Simulated step. Grounded in the issue file, not a real church log.
+## Milestones
 
-## What happened?
-- 2026-12-03 — `partly`: Still open on 3 December 2026. No harvest claimed.
+### 1. Voices reach the steward
+- When: 2026-11-16 → 2026-11-20
+- Flag: AI proposed; steward approved
+- What happened? `worked` — The first voices, named and dated.
+- Tasks:
+  - Send a dated note of what failed — **Easy** — 1 signed up (Tadiwa 046 (demo)) — done
+  - Name the street or the clinic — **Easy** — 1 signed up (Rufaro 047 (demo)) — done
 
-Cultivator signups recorded in this demo: **151**.
+### 2. Plant the seed and notify the people who raised it
+- When: 2026-11-23 → not done
+- Flag: Steward edited; waiting on the steward
+- What happened? `open` — AI proposed this milestone. Steward Nyasha (demo) has not marked it done. Snapshot date 3 December 2026.
+- Tasks:
+  - Tell each person the harvest goal — **Easy** — 1 signed up (Panashe 048 (demo)) — open
+  - Agree the goal in one sentence — **Medium** — 1 signed up (Tinashe 049 (demo)) — open
 
-Grounded in the public issue files under `issues/zimbabwe/`. Outcomes here are invented for the pitch.
+No harvest. The snapshot is 3 December 2026 and the goal is not met.
+

@@ -4,19 +4,20 @@ id: history-readme
 title: Hills Community Church simulated history
 ---
 
-**SIMULATED DEMO DATA.** Every file in this folder is fiction for a pitch. Hills Community Church is not a real congregation. Do not cite these files from `issues/`, `playbook/examples/`, or a lesson.
+**SIMULATED DEMO DATA.** Fiction for a pitch. Do not cite this folder from `issues/` or `playbook/examples/`.
 
-# Simulated history, January 2024 to December 2026
+# Simulated history, 8 January 2024 to 3 December 2026
 
-A high-density Harare suburb, using the real issue ids (water, sewage, ambulances, medicine, wetlands, electricity, refuse, roads, school fees) and the real seasonal shape: rains and cholera worry in the wet months, taps worse late in the dry season, school levies at term start. The events, names, and counts are invented.
+Hills Community Church is a demo name in a high-density Harare suburb. The topics match `issues/zimbabwe/`. The events do not.
 
-- `40` seeds in `seeds/`
-- `680` voices in `voices.jsonl`
-- Stewardship: `timeline.md`
+A seed has one **harvest goal** (the problem fully fixed). **Growth** is an ordered list of milestones. Each milestone has one to four tasks tagged Easy, Medium, or Bigger. The brain proposes; the steward approves or edits; cultivators sign up; the steward marks done.
+
+- 40 seeds in `seeds/`
+- 660 voices in `voices.jsonl`
+- 360 unique demo people spoke; 150 of them signed a task (0.417)
+- Timeline: `timeline.md`
 - Counts: `stats.md`
-- Cross-links: `index.md`
-- Import bundle: `export.json` (see `SCHEMA.md`)
+- Index: `index.md`
+- Import: `export.json` (`schema_version` 2, see `SCHEMA.md`)
 
-Mix: 15 harvested, 8 partial, 5 failed, 5 abandoned, 7 still active on 3 December 2026. A few harvested seeds record a later replant when the yes slipped. Some seeds sit fallow on purpose.
-
-Steward Tariro (demo) starts the file on 8 January 2024 and hands it to Steward Nyasha (demo) on 16 March 2025. A joint action with a neighbouring parish is named on the timeline as a **pitch-only idea**. It is not in the counts.
+No date in this folder is after 3 December 2026. Steward Tariro (demo) hands the file to Steward Nyasha (demo) on 16 March 2025. A joint parish seed is a pitch-only idea and is not counted.

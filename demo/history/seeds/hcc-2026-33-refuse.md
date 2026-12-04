@@ -5,33 +5,38 @@ title: Mbare refuse day
 church: Hills Community Church
 place: Harare high-density suburb
 topic: refuse-collection
-area: Mbare
+area: "Mbare"
 status: abandoned
 started: 2026-07-13
-closed: 2026-09-12
-cultivators: 109
+closed: 2026-07-25
+model: milestones
 ---
 
 **SIMULATED DEMO DATA.** Not a real church, not real people, not a source. Do not cite this file as fact.
 
 # Mbare refuse day
 
-Win line: The receipt and the missed weeks are in one note.
+**Harvest goal:** The paid collection day in Mbare happens every week and the corner pile is gone.
 
-## Stages
-- **seed** (2026-07-13): Win line written.
-- **sprout** (2026-07-27): 21 dated voices grouped.
-- **plant** (2026-08-10): One office, one question.
-- **harvest** (2026-09-12): Result recorded. Not a moral verdict.
+Growth is the milestones below. Harvest is only the last line, and only if the goal is met on the ground.
 
-## Steps taken
-- 2026-07-15: Keep the receipt. Simulated step. Grounded in the issue file, not a real church log.
-- 2026-07-22: Note missed weeks. Simulated step. Grounded in the issue file, not a real church log.
-- 2026-07-29: Ask for the paid weekday in writing. Simulated step. Grounded in the issue file, not a real church log.
+## Milestones
 
-## What happened?
-- 2026-09-12 — `didn't`: The seed was rested before a full ask. People were tired or the notes were too thin.
+### 1. Voices reach the steward
+- When: 2026-07-13 → 2026-07-17
+- Flag: AI proposed; steward approved
+- What happened? `worked` — The first voices, named and dated.
+- Tasks:
+  - Send a dated note of what failed — **Easy** — 1 signed up (Nyasha 094 (demo)) — done
 
-Cultivator signups recorded in this demo: **109**.
+### 2. Plant the seed and notify the people who raised it
+- When: 2026-07-20 → 2026-07-25
+- Flag: Steward edited; steward approved
+- What happened? `didn't` — Notes were too thin, or people could not continue. Rested. Not a harvest.
+- Tasks:
+  - Tell each person the harvest goal — **Easy** — 1 signed up (Gamuchirai 095 (demo)) — done
 
-Grounded in the public issue files under `issues/zimbabwe/`. Outcomes here are invented for the pitch.
+**Fallow:** 2026-07-20 to 2026-07-25. Rested. The next push would have been noise. The file stayed.
+
+No harvest. The goal was not met.
+

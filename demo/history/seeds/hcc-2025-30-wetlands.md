@@ -5,33 +5,38 @@ title: Downstream note from Waterfalls
 church: Hills Community Church
 place: Harare high-density suburb
 topic: wetlands-monavale
-area: Waterfalls
+area: "Waterfalls"
 status: abandoned
 started: 2025-11-02
-closed: 2025-12-30
-cultivators: 88
+closed: 2025-11-14
+model: milestones
 ---
 
 **SIMULATED DEMO DATA.** Not a real church, not real people, not a source. Do not cite this file as fact.
 
 # Downstream note from Waterfalls
 
-Win line: A letter citing section 73 is actually sent.
+**Harvest goal:** The clearing that sends floodwater toward Waterfalls has stopped. No new stands are going in on that ground.
 
-## Stages
-- **seed** (2025-11-02): Win line written.
-- **sprout** (2025-11-16): 17 dated voices grouped.
-- **plant** (2025-11-30): One office, one question.
-- **harvest** (2025-12-30): Result recorded. Not a moral verdict.
+Growth is the milestones below. Harvest is only the last line, and only if the goal is met on the ground.
 
-## Steps taken
-- 2025-11-04: Say what the wetland does for drainage. Simulated step. Grounded in the issue file, not a real church log.
-- 2025-11-11: Date any graders seen. Simulated step. Grounded in the issue file, not a real church log.
-- 2025-11-18: Cite section 73 and section 113. Simulated step. Grounded in the issue file, not a real church log.
+## Milestones
 
-## What happened?
-- 2025-12-30 — `didn't`: The seed was rested before a full ask. People were tired or the notes were too thin.
+### 1. Voices reach the steward
+- When: 2025-11-02 → 2025-11-06
+- Flag: Steward edited; steward approved
+- What happened? `worked` — The first voices, named and dated.
+- Tasks:
+  - Send a dated note of what failed — **Easy** — 1 signed up (Tanaka 108 (demo)) — done
 
-Cultivator signups recorded in this demo: **88**.
+### 2. Plant the seed and notify the people who raised it
+- When: 2025-11-09 → 2025-11-14
+- Flag: AI proposed; steward approved
+- What happened? `didn't` — Notes were too thin, or people could not continue. Rested. Not a harvest.
+- Tasks:
+  - Tell each person the harvest goal — **Easy** — 1 signed up (Anesu 109 (demo)) — done
 
-Grounded in the public issue files under `issues/zimbabwe/`. Outcomes here are invented for the pitch.
+**Fallow:** 2025-11-09 to 2025-11-14. Rested. The next push would have been noise. The file stayed.
+
+No harvest. The goal was not met.
+
