@@ -51,17 +51,26 @@ Church mother bodies are not councillors and not provincial councils. The notes 
 
 A local pastor using Seedwork is not speaking as one of these bodies. The app is a congregation-level path. It does not replace their national voice, and it does not claim their authority.
 
+## What the 3 December 2026 local research adds
+
+For Harare service delivery, that pass states two limited facts. It does not replace the silences below.
+
+- **Constitution section 276**, as that pass summarises it for roads: local authorities govern local affairs and may raise revenue for their responsibilities. The pass does not quote the section. Do not invent the rest of it.
+- **Ward councillor.** The first elected official a resident can ask to raise a suburb's water outage, a repeated sewer burst, a feeder fault, or a similar local failure at the monthly council meeting. The pass cites section 276 and the Urban Councils Act on ordinary monthly meetings. A councillor can help log a ZETDC fault. A councillor does not dispatch electricity crews. Named in sources, not as a general directory: councillor Costa Mande (finance committee chair, ambulance levy and the 2026 budget); Finance and Development Committee chairperson Jubilation Shoko (2027 budget); Ward 41 councillor Kudzai Kadzombe is named only in the refuse reporting, and refuse has no issue file. Do not invent other councillors.
+
+The offices for water, sewage, ambulances, wetlands and electricity are in those issue files. Medicine still runs through the Ministry of Health and Child Care, NatPharm, Treasury, and, locally, City of Harare Health Services.
+
 ## Not established in the notes
 
 Do not state any of the following as fact:
 
-- How urban or rural councillors are elected, how long they serve, or what they may lawfully do.
+- How urban or rural councillors are elected, how long they serve, or the rest of what they may lawfully do beyond the sentence above.
 - Whether any city has an executive mayor or a ceremonial mayor, and who holds that office.
 - What a provincial council, a provincial minister, or a metropolitan structure is, or who sits on it.
 - A statutory procedure for petitioning a council.
 - That "the mayor" is the right office for a medicine shortage. The tactic file `working-group-to-mayor` uses "mayor" as plain language for a small meeting with a local office. These notes do not identify that office.
 
-If a pastor asks "who in our town is responsible?", the honest answer is: the notes identify national health bodies and one named MP on the health committee; they do not identify the local office. Ask the pastor who residents already approach. Do not guess.
+If a Steward asks "who in our town is responsible?", start with the issue file. For Harare water, sewage, ambulances, wetlands and electricity, those files name a department. They still do not name the sitting mayor. Ask who residents already approach. Do not guess a name.
 
 ## Sources
 
@@ -78,3 +87,8 @@ If a pastor asks "who in our town is responsible?", the honest answer is: the no
 - http://archive.niza.nl/docs/200610161454027372.pdf
 - https://www.globalministries.org/zimbabwe-council-of-churches-shares-pastoral-letters-promoting-peaceful-elections/
 - https://narratingthenation.com/mawarire
+- https://zimlii.org/akn/zw/act/2013/1/eng@2017-09-07
+- https://opencouncil.co.zw/wp-content/uploads/2024/08/Urban-Councils-Act-Chapter-29-15.pdf
+- https://www.zimlive.com/city-of-harare-has-4-ambulances-proposes-us1-emergency-services-levy/
+- https://www.hararecity.co.zw/resources/download/381
+- https://thenarrativenetwork.org/news/harare-water-supplies-under-threat-as-council-battles-foreign-currency-shortages

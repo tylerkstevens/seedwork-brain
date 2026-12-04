@@ -3,12 +3,12 @@ id: health-medicine-shortages
 title: Public hospital medicine and drug shortages
 country: zimbabwe
 kind: issue
-updated: 2026-12-03
+updated: 2026-12-04
 ---
 
 # Public hospital medicine and drug shortages
 
-Canonical figures for this problem node. If a number is not in this file, it is not in the record. Do not estimate a newer figure. Do not collapse a shortfall or a stockout into a verdict of corruption. The pastor decides what the gap means.
+Canonical figures for this problem node. If a number is not in this file, it is not in the record. Do not estimate a newer figure. Do not collapse a shortfall or a stockout into a verdict of corruption. The Steward decides what the gap means.
 
 Dates below are the dates of the reports, not a claim that the same shelf is empty today.
 
@@ -39,6 +39,7 @@ These notes are not a legal opinion and not a litigation strategy.
 - **National Pharmaceutical Company (NatPharm).** Zimbabwe's central medical stores. NatPharm's site says it was established in 2001 through an Act of Parliament to procure, store and distribute medicines and medical supplies to public health institutions. It is a parastatal under MoHCC. The enabling statute is the Government Medical Stores (Commercialisation) Act, 2000 (Act 13/2000), commenced 1 December 2000. In performing its functions the company is to give priority to serving the needs of the State, to the extent compatible with sound business practice.
 - **Treasury / Ministry of Finance.** Controls whether an approved health allocation is released as cash. The recurring official complaint in these sources is late and unpredictable disbursement, not only the headline allocation.
 - **Secondary, not the first door for this demo.** The Medicines Control Authority of Zimbabwe (MCAZ) handles quality and registration. Individual hospitals and local-authority buyers matter because, under the Zimbabwe Assisted Pool System, funds go to facilities, which then decide how much to pay NatPharm.
+- **Local, Harare (added 3 December 2026).** City of Harare Health Services Department runs council clinics. A council clinic that is unpaid or under-stocked sits on the same NatPharm pipeline. The ward councillor and the council health committee are the local offices a resident can ask. The national bodies above still control supply and cash releases. Source for this local layer: the 3 December 2026 local-issues research, which points at the same NatPharm and NewZimbabwe reports already cited below, and at [ZimLII's Constitution consolidation](https://zimlii.org/akn/zw/act/2013/1/eng@2017-09-07) for sections 76 and 29. That pass did not replace the Veritas text in the Law section.
 
 Sources: [Public Health Act](https://zimlii.org/akn/zw/act/2018/11/eng@2018-08-31); [NewZimbabwe, 11 October 2026](https://www.newzimbabwe.com/funding-gap-in-health-sector-triggers-medicines-shortages-staffing-crisis-in-zimbabwe/); [natpharm.co.zw/about](https://www.natpharm.co.zw/about); [NatPharm copy of the 2000 Act](https://www.natpharm.co.zw/document/11/download); [CITE, 10 December 2024](https://cite.org.zw/govt-urged-to-prioritise-natpharm-in-budget-allocation/); [UNICEF 2026 Health Budget Brief](https://www.unicef.org/zimbabwe/reports/unicef-2026-health-budget-brief); [CITE, 14 September 2026](https://cite.org.zw/2-7m-hospital-debt-cripples-natpharm-as-critical-medicines-run-out/).
 
@@ -119,11 +120,24 @@ Essential-medicine availability around 50% against a 70% aspiration; late releas
 
 Source: [NewZimbabwe, 11 October 2026](https://www.newzimbabwe.com/funding-gap-in-health-sector-triggers-medicines-shortages-staffing-crisis-in-zimbabwe/).
 
+## Local gap
+
+The 3 December 2026 local pass did not find a verified 2025–2026 stockout list for named Harare or Chitungwiza council clinics. Do not invent one. Reports from Cultivators would be the local evidence. Hills Community Church is a demo name in that research, not a real congregation and not a source of counts.
+
+That pass says council clinics buy through the NatPharm system, and that Bulawayo City Health appeared as a debtor at the September 2026 warehouse visit. The notes higher on this page name United Bulawayo Hospitals and Mpilo Central Hospital as the largest debtors. Do not add any other debtor name.
+
+The same pass says not to re-state the UNICEF budget percentages in a demo unless the UNICEF PDF is re-read that day. The percentages already on this page come from the earlier notes, which did read that PDF. Do not invent a newer percentage.
+
+## Peaceful responses tried
+
+- Parliamentary oversight visits and pre-budget hearings produced the public NatPharm record on this page.
+- A step the local research calls consistent with that record: collect anonymised reports of what the local clinic did not have this month. The Steward takes the count, section 76 (including subsection 4), and the October 2026 "around 50%" figure to the councillor and City Health, and asks what the clinic requested from NatPharm and what was delivered.
+
 ## What a brief may say, and what it must not
 
 A factual pairing, using only this file, can say: section 76 promises access to basic health care, including for chronic illness, and says no one may be refused emergency treatment, within the resources qualifier in section 76(4). MoHCC and NatPharm are the responsible bodies, and Treasury controls releases. UNICEF put the 2026 health allocation at 10.5% of the national budget, against the 15% Abuja pledge, and recorded a 33% cut in the drugs line. In September 2026 the Bulawayo warehouse was out of paracetamol and had had no metronidazole IV for more than six months. In October 2026 the health secretary said essential-medicine availability was around 50%.
 
-The pastor, not the model, says whether that is a moral failure.
+The Steward, not the model, says whether that is a moral failure. Say plainly that no Harare clinic stock list is in this file.
 
 Do not import a congregant count. A sentence in the research notes ("Here are 200 congregants' reports") is an illustration of how a pastor might speak. It is not data.
 
@@ -140,3 +154,4 @@ Do not import a congregant count. A sentence in the research notes ("Here are 20
 - https://cite.org.zw/govt-urged-to-prioritise-natpharm-in-budget-allocation/
 - https://cite.org.zw/2-7m-hospital-debt-cripples-natpharm-as-critical-medicines-run-out/
 - https://www.newzimbabwe.com/funding-gap-in-health-sector-triggers-medicines-shortages-staffing-crisis-in-zimbabwe/
+- https://zimlii.org/akn/zw/act/2013/1/eng@2017-09-07
