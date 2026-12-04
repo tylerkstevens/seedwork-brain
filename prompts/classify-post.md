@@ -35,9 +35,12 @@ Only issue files present in the context. The closed list in this repo is:
 - `health-medicine-shortages` — public-clinic and hospital medicines, NatPharm, the health budget, section 76
 - `wetlands-monavale` — Monavale Vlei, as that file records it. Do not add other wetlands
 - `electricity-outages` — unplanned power cuts. Scheduled load-shedding is not the 2026 line in that file
+- `refuse-collection` — missed refuse trucks, dumpsites, the monthly refuse charge
+- `roads-potholes` — potholes, dust, and streets in high-density Harare
+- `school-fees` — learners sent home or kept out of class over unpaid fees or levies
 - `cash-shortage-and-bond-notes` — the 2016 cash shortage and bond notes, not a 2026 brief
 
-School fees, refuse, roads, housing demolitions, unpaid wages, fuel prices, and party politics have no node. Lines in `demo/sample-voices.md` are samples, not posts, and the sections marked "no issue file" do not create a node. Return `problem_node: null`.
+Housing demolitions, unpaid wages, fuel prices, and party politics have no node. Lines in `demo/sample-voices.md` are samples, not posts. Return `problem_node: null` when nothing matches. Do not create a node for a demolition story.
 
 A post about cholera with no separate water or sewage event still maps to `clean-water` or `sewage`, not a new id. A borehole post maps to `clean-water`. Do not map a wetlands post to `clean-water` unless the post is about the tap, not the vlei.
 

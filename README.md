@@ -39,7 +39,7 @@ The research notes proposed a different order (speak before gathering voices; a 
 ## Layout
 
 ```
-playbook/     one file per stage, plus principles-momentum.md
+playbook/     stages, principles-momentum.md, step-library.md, harvest-criteria.md, examples/
 tactics/      one file per engagement option; outcomes append under ## Lessons
 issues/zimbabwe/   seeds' problem nodes (law, office, dated facts, peaceful responses)
 demo/         sample voices, labeled as samples, never as quotes
@@ -58,11 +58,16 @@ lessons/      the lesson entry format
 | `health-medicine-shortages` | `issues/zimbabwe/health-medicine-shortages.md` |
 | `wetlands-monavale` | `issues/zimbabwe/wetlands-monavale.md` |
 | `electricity-outages` | `issues/zimbabwe/electricity-outages.md` |
+| `refuse-collection` | `issues/zimbabwe/refuse-collection.md` |
+| `roads-potholes` | `issues/zimbabwe/roads-potholes.md` |
+| `school-fees` | `issues/zimbabwe/school-fees.md` |
 | `cash-shortage-and-bond-notes` | `issues/zimbabwe/cash-shortage-and-bond-notes.md` |
 
-`cash-shortage-and-bond-notes` is a 2016 record. It has no current law section and no 2026 figures. The other rows come from the 3 December 2026 local-issues research. Medicine also keeps the earlier national figures. Sample lines for these seeds, and for topics with no file, are in `demo/sample-voices.md`. They are not quotes.
+`cash-shortage-and-bond-notes` is a 2016 record. It has no current law section and no 2026 figures. The Harare rows come from the 3 December 2026 local-issues research. Medicine also keeps the earlier national figures. Sixty demo lines, plus four school-fee lines, are in `demo/sample-voices.md`. They are not quotes.
 
-Refuse, roads, housing demolitions, school fees, wages, and fuel have no issue file. The classifier returns no node rather than inventing one. Cholera is a fact inside `clean-water` and `sewage`, not its own seed. Boreholes are inside `clean-water`.
+Housing demolitions, wages, and fuel have no issue file. The classifier returns no node rather than inventing one. A sourced partial case about St Martins is in `playbook/examples/` and is not a problem node. Cholera stays inside `clean-water` and `sewage`. Boreholes stay inside `clean-water`.
+
+How a seed is judged done, rested, or replanted: `playbook/harvest-criteria.md`. Concrete steps, each tied to a case: `playbook/step-library.md`. The cases themselves: `playbook/examples/`.
 
 ### Tactics (closed list)
 
